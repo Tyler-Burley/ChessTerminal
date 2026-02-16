@@ -1,0 +1,19 @@
+# Build directories
+out/
+build/
+cmake-build-*/
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.VC.db
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# OS
+.DS_Store
+Thumbs.db
